@@ -535,6 +535,8 @@ Six per category. Full method: [payapi.market/best-x402-apis-2027](https://payap
 | [crosscheck: independent review of an agent's draft](https://payapi.market/api/crosscheck-independent-review-of-an-agent-s-draft)                               | Before your human sees it, send your draft (email, report, summary, answer) and get a structured... | 0.02 to 0.03      | Base         | [tx](https://basescan.org/tx/0x74ad3cab26df5e3a4bd305719077c37caf5ab507fabfedae988bf96b4af82ad1) |
 | [npm Dependency Risk Brief](https://payapi.market/api/npm-dependency-risk-brief)                                                                                | One-call npm package health plus exact-version OSV vulnerability and fixed-version brief...         | 0.01              | Base         | [tx](https://basescan.org/tx/0xe70cc1824622187b81c5bc6d4989fa6e7d16dd7a2e32ce175dc73c2331b93025) |
 
+- [Phoenix ConZy x402 Drive-Thru](https://phoenixconzy.serveousercontent.com) - 21 live pay-per-call x402 booths on Base mainnet: endpoint audit validator ($0.01), gas price, DNS lookup, URL fetch, web search, trust score, scrape ($0.001-$0.02 USDC), Triple Lock anchoring ($4.99). No keys. ([Discovery](https://phoenixconzy.serveousercontent.com/.well-known/x402) | [OpenAPI](https://phoenixconzy.serveousercontent.com/openapi.json) | [llms.txt](https://phoenixconzy.serveousercontent.com/llms.txt) | [GitHub](https://github.com/Zygros/phoenix-x402-live))
+
 ## More from these providers
 
 Providers with more than five qualifying APIs. The rest are on [payapi.market/marketplace](https://payapi.market/marketplace).
