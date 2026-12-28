@@ -2,3 +2,4 @@ x402 APIs that are not listed on PayAPI Market. Maintained by hand; see the [con
 
 | API | What it does | Price/call | Chains | Verified | Listing |
 | --- | ------------ | ---------- | ------ | -------- | ------- |
+| [Veto402](https://apix402data.com/api/intel402) | Pre-payment x402 quote, recipient wallet, and prompt-injection check | $0.003 | Base, Solana, Polygon, Arbitrum | Yes | [Docs](https://apix402data.com/veto402) |
